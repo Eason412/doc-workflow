@@ -1,6 +1,6 @@
 ---
 name: translate
-description: "中英互译规范：英译中、中译英都用，覆盖论文、技术文档和笔记；原文可以是 Markdown、LaTeX、纯文本或 PDF。只润色、不翻译时不用。"
+description: "中英互译规范：英译中、中译英都用，覆盖论文、技术文档和笔记，原文可以是 Markdown、LaTeX、纯文本或 PDF。只润色、不翻译时不用。"
 ---
 
 # 中英翻译规范
